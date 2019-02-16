@@ -22,3 +22,6 @@ MARWIN intends to reduce the manufacturing cost and development time of rovers b
 * Testing and analysis.
 * Modification and finalizing the design.
 
+# Rover Actions Flowchart:
+
+![alt text](https://www.researchgate.net/profile/Nathalie_Mitton/publication/282195030/figure/fig5/AS:325787430473733@1454685184598/Rover-actions-Flowchart.png)
