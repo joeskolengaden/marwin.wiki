@@ -1,4 +1,7 @@
+
+
 Reference :+1: [oneguyoneblog.com](https://oneguyoneblog.com/2017/06/20/mosquitto-mqtt-node-red-raspberry-pi/)
+
 ************
 Setting up your own local, private and secure ‘Internet of Things’ (IoT) server is easy with Mosquitto, Node Red and a Raspberry Pi. Sometimes this route is preferable to a cloud-based IoT solution. Because ‘the cloud‘ is just someone else’s computer, and you never know where your data will end up or when they will alter or terminate their services.
 
