@@ -48,3 +48,23 @@ Save the file and restart the broker:
 `sudo systemctl restart mosquitto`
 
 You can now test Mosquitto again with MQTT Lens. It will be unable to connect to the broker unless you configure it to use your username and password.
+
+#Installing Node Red
+
+Install the latest node.js, the run-time environment for executing JavaScript code server-side:
+
+`sudo apt-get install nodejs`
+
+Install Node Red:
+
+`sudo apt-get install nodered`
+
+Make Node Red start automatically when the Pi boots:
+
+`sudo systemctl enable nodered.service`
+
+Start Node Red:
+
+`sudo node-red`
+
+Now you can find the browser-based GUI of Node Red at http://<IP address of your Pi>:1880
