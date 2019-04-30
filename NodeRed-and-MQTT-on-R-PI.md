@@ -19,4 +19,29 @@ Node-RED is a programming tool developed by IBM for wiring together hardware dev
 Download and install the required packages:
 
 `sudo apt-get update`
+
 `sudo apt-get install mosquitto mosquitto-clients`
+
+The MQTT broker is now operating on your Pi’s TCP port 1883.
+ You can test Mosquitto by installing the ["MQTT Lens"](https://chrome.google.com/webstore/detail/mqttlens/hemojaaeigabkbcookmlgmdigohjobjm) extension for Google Chrome.
+
+# Securing MQTT with passwords
+
+By default, Mosquitto will allow anonymous access. We will now set Mosquitto up to require usernames and passwords from clients before they can connect. Use the utility mosquitto_passwd to generate the passwords file /etc/mosquitto/passwd:
+
+`sudo mosquitto_passwd -c /etc/mosquitto/passwd yourusernamehere`
+
+Replace ‘yourusernamehere’ with your new username. Then create a new (empty) configuration file which tells Mosquitto to use the passwords file:
+
+`sudo nano /etc/mosquitto/conf.d/default.conf`
+
+In the file, copy and paste the following two lines:
+
+`allow_anonymous false`
+`password_file /etc/mosquitto/passwd`
+
+Save the file and restart the broker:
+
+`sudo systemctl restart mosquitto`
+
+You can now test Mosquitto again with MQTT Lens. It will be unable to connect to the broker unless you configure it to use your username and password.
