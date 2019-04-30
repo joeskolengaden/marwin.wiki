@@ -17,5 +17,6 @@ Node-RED is a programming tool developed by IBM for wiring together hardware dev
 # Installing the Mosquitto MQTT broker
 
 Download and install the required packages:
-`sudo apt-get update
-sudo apt-get install mosquitto mosquitto-clients`
+
+`sudo apt-get update`
+`sudo apt-get install mosquitto mosquitto-clients`
