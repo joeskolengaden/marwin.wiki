@@ -13,3 +13,9 @@ Mosquitto is a popular MQTT server (‘broker’) that has great community suppo
 # Node Red
 
 Node-RED is a programming tool developed by IBM for wiring together hardware devices, APIs and online services. It provides a browser-based editor that makes it easy to wire together flows using a wide range of nodes that can be deployed to its runtime in a single click.
+
+# Installing the Mosquitto MQTT broker
+
+Download and install the required packages:
+`sudo apt-get update
+sudo apt-get install mosquitto mosquitto-clients`
