@@ -88,3 +88,8 @@ Start Node Red:
 `sudo node-red`
 
 Now you can find the browser-based GUI of Node Red at http://<IP address of your Pi>:1880
+
+#Install Node-Red-Dashboard
+
+`npm install node-red-dashboard`
+
