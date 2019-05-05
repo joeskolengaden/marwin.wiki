@@ -17,6 +17,21 @@ Mosquitto is a popular MQTT server (‘broker’) that has great community suppo
 # Node Red
 **********
 Node-RED is a programming tool developed by IBM for wiring together hardware devices, APIs and online services. It provides a browser-based editor that makes it easy to wire together flows using a wide range of nodes that can be deployed to its runtime in a single click.
+
+# What can you do with Node-RED?
+
+Node-RED makes it easy to:
+
+Access your RPi GPIOs
+Establish an MQTT connection with other boards (Arduino, ESP8266, etc)
+Create a responsive graphical user interface for your projects
+Communicate with third-party services (IFTTT.com, Adafruit.io, Thing Speak, etc)
+Retrieve data from the web (weather forecast, stock prices, emails. etc)
+Create time triggered events
+Store and retrieve data from a database
+Here’s a library with some [examples](http://flows.nodered.org/) of flows and nodes for Node-RED.
+
+
 **********
 # Installing the Mosquitto MQTT broker
 **********
@@ -59,6 +74,10 @@ Install the latest node.js, the run-time environment for executing JavaScript co
 Install Node Red:
 
 `sudo apt-get install nodered`
+
+or install latest version
+
+`pi@raspberry:~ $ bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)`
 
 Make Node Red start automatically when the Pi boots:
 
