@@ -1,7 +1,6 @@
 
 
-Reference :+1: [oneguyoneblog.com](https://oneguyoneblog.com/2017/06/20/mosquitto-mqtt-node-red-raspberry-pi/)
-
+Reference :+1: [oneguyoneblog.com](https://oneguyoneblog.com/2017/06/20/mosquitto-mqtt-node-red-raspberry-pi/) , 
                [randomnerdtutorials.com](https://randomnerdtutorials.com/esp32-mqtt-publish-subscribe-arduino-ide/)
 
 ************
