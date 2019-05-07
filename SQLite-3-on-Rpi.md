@@ -1,0 +1,1 @@
+Refence: [randomnerdtutorials.com](https://randomnerdtutorials.com/sqlite-database-on-a-raspberry-pi/)
